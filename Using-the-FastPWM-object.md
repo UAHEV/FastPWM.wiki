@@ -1,5 +1,3 @@
-# Using a FastPWM object
-
 With a FastPWM object created, we can now output stuff with PWM.
 
 To set a new output, use 
