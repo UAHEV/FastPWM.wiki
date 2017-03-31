@@ -1,9 +1,9 @@
-Creating a FastPWM object is easy! Here's an example:
+Creating a fastPWM object is easy! Here's an example:
 
 ```c++
-#include "FastPWM.h"
+#include "fastPWM.h"
 
-FastPWM example = FastPWM(5, 0, false, 0, 0, 100, 200, 5, 95);
+fastPWM example = fastPWM(5, 0, false, 0, 0, 100, 200, 5, 95);
 ```
 
 The above constructor is broken down into the following pieces of info
@@ -18,5 +18,4 @@ The above constructor is broken down into the following pieces of info
 | 5-6       | mapInHigh/mapOutHigh      | The highest value coming in and the highest value going out           |
 | 7-8       | lowWarning/highWarning    | The values at which an override will take place, in terms of the input values |
 
-With all these entered, the FastPWM object is now entirely ready for use. Let's ~~~use it!~~~
-
+With all these entered, the fastPWM object is now entirely ready for use. Let's [use it](https://github.com/UAHEV/FastPWM/wiki/Using-the-FastPWM-object)
